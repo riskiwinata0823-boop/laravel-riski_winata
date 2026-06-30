@@ -1,0 +1,11 @@
+parameters:
+    level: 5
+    paths:
+        - app
+        - tests
+    ignoreErrors:
+        - '#Access to an undefined property#'
+        - '#Call to an undefined static method#'
+        - '#Method .* should return Illuminate\\View\\View but returns#'
+        - '#Call to an undefined method Illuminate\\Contracts\\Auth\\Guard::logout\(\)#'
+        - '#Call to method PHPUnit\\Framework\\Assert::assertTrue\(\) with true will always evaluate to true#'

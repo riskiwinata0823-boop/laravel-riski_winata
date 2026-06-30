@@ -1,0 +1,36 @@
+{
+  "name": "Laravel Product API - Riski Winata",
+  "version": "1.0.0",
+  "items": [
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/login",
+        "body": {
+          "email": "riskiwinata0823@gmail.com",
+          "password": "kiki0823"
+        }
+      }
+    },
+    {
+      "name": "Product - Get All Products (Pagination & Search)",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/products?search=&page=1"
+      }
+    },
+    {
+      "name": "Product - Create New Product",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/products",
+        "body": {
+          "name": "Produk Sampel Baru",
+          "price": 15000,
+          "stock": 20
+        }
+      }
+    }
+  ]
+}
